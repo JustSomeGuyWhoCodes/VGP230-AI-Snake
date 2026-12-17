@@ -1,0 +1,18 @@
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+
+# Compiled files
+*.obj
+*.pdb
+*.ilk
+*.exe
